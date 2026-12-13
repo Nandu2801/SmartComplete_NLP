@@ -1,0 +1,16 @@
+{
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "editor.tabSize": 4,
+  "search.exclude": {
+    "**/__pycache__/**": true,
+    "**/.pytest_cache/**": true,
+    "**/_archive/**": true,
+    "**/*.pyc": true
+  },
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/_archive": true
+  }
+}

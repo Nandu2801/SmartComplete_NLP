@@ -1,0 +1,11 @@
+{
+  "bigram": {
+    "lambda1": 0.1,
+    "lambda2": 0.9
+  },
+  "trigram": {
+    "lambda1": 0.1,
+    "lambda2": 0.2,
+    "lambda3": 0.7
+  }
+}

@@ -1,0 +1,7 @@
+model,lambda1,lambda2,lambda3,validation_perplexity
+Interpolated Bigram,0.1,0.9,,7.015690350107783
+Interpolated Bigram,0.3,0.7,,8.030045725067769
+Interpolated Bigram,0.5,0.5,,10.213697730651806
+Interpolated Trigram,0.4,0.3,0.3,7.392838385979077
+Interpolated Trigram,0.2,0.3,0.5,5.993775790240947
+Interpolated Trigram,0.1,0.2,0.7,5.715339976802449
