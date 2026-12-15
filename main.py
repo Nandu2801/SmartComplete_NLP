@@ -7,6 +7,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent
+DATASET_PATH = ROOT / "data" / "nlp_customer_support_classification.csv"
 sys.path.insert(0, str(ROOT))
 
 from src.preprocess import (build_vocabulary, read_documents,
@@ -133,8 +134,11 @@ def prediction_fn(model, kind, weights, interpolator, alpha):
 
 
 def run(interactive: bool = False):
-    csv_path = ROOT.parent / "nlp_customer_support_classification (1).csv"
-    train, validation, test, vocabulary = prepare_data(csv_path)
+    if not DATASET_PATH.is_file():
+        raise FileNotFoundError(
+            f"Bundled customer-support dataset not found: {DATASET_PATH}"
+        )
+    train, validation, test, vocabulary = prepare_data(DATASET_PATH)
     model = NGramModel(train, vocabulary)
     interpolator = InterpolatedNGram(model)
 

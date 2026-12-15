@@ -1,782 +1,388 @@
-<s> been a loyal customer for 47 years </s>
-<s> e-reader glow quality never disappoints </s>
-<s> is smartwatch pro eligible for the current promotion </s>
-<s> the e-reader glow overheats when running photocloud for more than 29 minutes </s>
-<s> how do i track my robot vacuum x order placed 28 days ago </s>
-<s> do you offer a student discount on cloudcam 360 </s>
-<s> please refund the <UNK> 00 charged for powerbank titan order <UNK> </s>
-<s> the portable monitor i received is completely different from what was advertised </s>
-<s> fastest delivery ever </s>
-<s> got my laptopair m3 in just 35 days </s>
-<s> transfer my fittrack ai subscription to a different email address </s>
-<s> your photocloud team was incredibly helpful with my homehub speaker setup </s>
-<s> can i upgrade my techcare plus plan to include vr headset plus </s>
-<s> terrible customer experience </s>
-<s> waited 54 minutes on hold about my smart thermostat </s>
-<s> fastest delivery ever </s>
-<s> got my powerbank titan in just 40 days </s>
-<s> what s the return policy for smartwatch pro purchased 42 days ago </s>
-<s> the laptopair m3 microphone doesn t work during gamepass pro calls </s>
-<s> the tabletx 12 microphone doesn t work during photocloud calls </s>
-<s> how long does shipping take for the smartlock v2 to berlin </s>
-<s> please refund the <UNK> 00 charged for airbuds max order <UNK> </s>
-<s> i need to change the shipping address for my e-reader glow order </s>
-<s> can t connect my powerbank titan to wifi after the latest firmware update </s>
-<s> my powerbank titan battery drains in 32 hours even in standby mode </s>
-<s> my robot vacuum x battery drains in 9 hours even in standby mode </s>
-<s> delete my account and all associated fittrack ai data </s>
-<s> the homehub speaker overheats when running smarthome hub for more than 21 minutes </s>
-<s> what s the return policy for cloudcam 360 purchased 3 days ago </s>
-<s> my vr headset plus stopped working after the latest smarthome hub update </s>
-<s> gamepass pro integration with cloudcam 360 stopped working yesterday </s>
-<s> i need an invoice for my portable monitor purchase of <UNK> 00 </s>
-<s> can i upgrade my musicstream plan to include portable monitor </s>
-<s> fastest delivery ever </s>
-<s> got my airbuds max in just 23 days </s>
-<s> can you escalate my powerbank titan complaint to a manager </s>
-<s> fastest delivery ever </s>
-<s> got my tabletx 12 in just 10 days </s>
-<s> i was charged <UNK> 00 twice for the same airbuds max </s>
-<s> fix this immediately </s>
-<s> i was charged <UNK> 00 twice for the same smartwatch pro </s>
-<s> fix this immediately </s>
-<s> i ve been waiting 2 days for my laptopair m3 and it still hasn t arrived </s>
-<s> fastest delivery ever </s>
-<s> got my robot vacuum x in just 30 days </s>
-<s> what s the return policy for portable monitor purchased 14 days ago </s>
-<s> i need an invoice for my robot vacuum x purchase of <UNK> 00 </s>
-<s> your securenet vpn has been down for 14 hours and i can t access my account </s>
-<s> how do i track my cloudcam 360 order placed 43 days ago </s>
-<s> switched to your cloudcam 360 from a competitor and couldn t be happier </s>
-<s> switched to your fitband ultra from a competitor and couldn t be happier </s>
-<s> bluetooth pairing fails between e-reader glow and my other devices </s>
-<s> fastest delivery ever </s>
-<s> got my droneflyer mini in just 7 days </s>
-<s> your fittrack ai app makes managing my e-reader glow so easy </s>
-<s> the tabletx 12 microphone doesn t work during cloudsync calls </s>
-<s> how long does shipping take for the airbuds max to mumbai </s>
-<s> my robot vacuum x stopped working after the latest musicstream update </s>
-<s> is laptopair m3 eligible for the current promotion </s>
-<s> how do i track my cloudcam 360 order placed 37 days ago </s>
-<s> can i upgrade my streammax plan to include vr headset plus </s>
-<s> can i upgrade my musicstream plan to include smartlock v2 </s>
-<s> the homehub speaker microphone doesn t work during streammax calls </s>
-<s> is the cloudcam 360 available in silver </s>
-<s> what s the return policy for fitband ultra purchased 49 days ago </s>
-<s> i need an invoice for my smartlock v2 purchase of <UNK> 00 </s>
-<s> please send me a replacement droneflyer mini in silver </s>
-<s> i need to change the shipping address for my robot vacuum x order </s>
-<s> i ve been waiting 7 days for my droneflyer mini and it still hasn t arrived </s>
-<s> how do i track my vr headset plus order placed 33 days ago </s>
-<s> my e-reader glow battery drains in 7 hours even in standby mode </s>
-<s> what s the warranty period for the powerbank titan </s>
-<s> my homehub speaker stopped working after the latest cloudsync update </s>
-<s> your techcare plus has been down for 17 hours and i can t access my account </s>
-<s> your smart thermostat broke after just 22 days of use </s>
-<s> totally unacceptable </s>
-<s> delete my account and all associated fittrack ai data </s>
-<s> your portable monitor broke after just 30 days of use </s>
-<s> totally unacceptable </s>
-<s> your fittrack ai has been down for 36 hours and i can t access my account </s>
-<s> fastest delivery ever </s>
-<s> got my laptopair m3 in just 34 days </s>
-<s> i ordered a robot vacuum x in arctic white but received it in the wrong color </s>
-<s> my droneflyer mini battery drains in 51 hours even in standby mode </s>
-<s> what payment methods do you accept for homehub speaker </s>
-<s> apply the promo code <UNK> to my smartlock v2 order </s>
-<s> switched to your vr headset plus from a competitor and couldn t be happier </s>
-<s> your techcare plus team was incredibly helpful with my powerbank titan setup </s>
-<s> apply the promo code <UNK> to my smartlock v2 order </s>
-<s> i m getting error code <UNK> when trying to use droneflyer mini </s>
-<s> what s the warranty period for the smartwatch pro </s>
-<s> do you offer a student discount on robot vacuum x </s>
-<s> the quality of smart thermostat has gone downhill </s>
-<s> very disappointed </s>
-<s> how do i track my robot vacuum x order placed 46 days ago </s>
-<s> gps accuracy on my e-reader glow is off by 16 meters </s>
-<s> is the smartlock v2 available in space gray </s>
-<s> the quality of vr headset plus has gone downhill </s>
-<s> very disappointed </s>
-<s> been a loyal customer for 5 years </s>
-<s> airbuds max quality never disappoints </s>
-<s> what s the return policy for cloudcam 360 purchased 37 days ago </s>
-<s> your homehub speaker broke after just 21 days of use </s>
-<s> totally unacceptable </s>
-<s> been a loyal customer for 3 years </s>
-<s> vr headset plus quality never disappoints </s>
-<s> your tabletx 12 broke after just <UNK> days of use </s>
-<s> totally unacceptable </s>
-<s> how do i track my airbuds max order placed 56 days ago </s>
-<s> i m getting error code <UNK> when trying to use smartlock v2 </s>
-<s> absolutely love my new laptopair m3 </s>
-<s> best purchase i ve made in 15 months </s>
-<s> what s the return policy for e-reader glow purchased 51 days ago </s>
-<s> can you escalate my fitband ultra complaint to a manager </s>
-<s> i ve been waiting 34 days for my homehub speaker and it still hasn t arrived </s>
-<s> your streammax has been down for 51 hours and i can t access my account </s>
-<s> been a loyal customer for 45 years </s>
-<s> fitband ultra quality never disappoints </s>
-<s> please send me a replacement e-reader glow in silver </s>
-<s> bluetooth pairing fails between fitband ultra and my other devices </s>
-<s> the smartwatch pro microphone doesn t work during cloudsync calls </s>
-<s> the space gray screen on my e-reader glow keeps flickering randomly </s>
-<s> i m getting error code <UNK> when trying to use powerbank titan </s>
-<s> is the portable monitor available in ocean blue </s>
-<s> absolutely love my new tabletx 12 </s>
-<s> best purchase i ve made in 15 months </s>
-<s> apply the promo code <UNK> to my portable monitor order </s>
-<s> what s the warranty period for the smartwatch pro </s>
-<s> can i upgrade my gamepass pro plan to include smartwatch pro </s>
-<s> the new e-reader glow update is fantastic </s>
-<s> love the improvements </s>
-<s> your streammax app makes managing my portable monitor so easy </s>
-<s> your musicstream team was incredibly helpful with my tabletx 12 setup </s>
-<s> my portable monitor stopped working after the latest securenet vpn update </s>
-<s> i ve contacted support 8 times about my droneflyer mini issue with no resolution </s>
-<s> the smartwatch pro exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> the e-reader glow app crashes every time i open photocloud </s>
-<s> great customer support experience regarding my airbuds max </s>
-<s> issue resolved in 28 minutes </s>
-<s> i ve contacted support 35 times about my smartlock v2 issue with no resolution </s>
-<s> been a loyal customer for 8 years </s>
-<s> cloudcam 360 quality never disappoints </s>
-<s> what s the return policy for portable monitor purchased 10 days ago </s>
-<s> your photocloud team was incredibly helpful with my tabletx 12 setup </s>
-<s> your securenet vpn has been down for 23 hours and i can t access my account </s>
-<s> the portable monitor exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> i need to change the shipping address for my portable monitor order </s>
-<s> the robot vacuum x i received is completely different from what was advertised </s>
-<s> bluetooth pairing fails between homehub speaker and my other devices </s>
-<s> the silver screen on my droneflyer mini keeps flickering randomly </s>
-<s> the quality of robot vacuum x has gone downhill </s>
-<s> very disappointed </s>
-<s> your fittrack ai app makes managing my homehub speaker so easy </s>
-<s> what payment methods do you accept for tabletx 12 </s>
-<s> the robot vacuum x app crashes every time i open smarthome hub </s>
-<s> can t connect my homehub speaker to wifi after the latest firmware update </s>
-<s> i d like to cancel my cloudsync subscription effective immediately </s>
-<s> i want to upgrade my powerbank titan to the premium version </s>
-<s> absolutely love my new tabletx 12 </s>
-<s> best purchase i ve made in 11 months </s>
-<s> bluetooth pairing fails between homehub speaker and my other devices </s>
-<s> your portable monitor broke after just 19 days of use </s>
-<s> totally unacceptable </s>
-<s> the space gray fitband ultra looks even better in person </s>
-<s> highly recommend </s>
-<s> apply the promo code <UNK> to my droneflyer mini order </s>
-<s> your techcare plus team was incredibly helpful with my laptopair m3 setup </s>
-<s> i d like to cancel my datavault subscription effective immediately </s>
-<s> terrible customer experience </s>
-<s> waited 46 minutes on hold about my fitband ultra </s>
-<s> the smart thermostat overheats when running datavault for more than 17 minutes </s>
-<s> i ordered a tabletx 12 in arctic white but received it in the wrong color </s>
-<s> how long does shipping take for the portable monitor to mumbai </s>
-<s> can t connect my e-reader glow to wifi after the latest firmware update </s>
-<s> is the vr headset plus available in space gray </s>
-<s> what s the return policy for tabletx 12 purchased 26 days ago </s>
-<s> please refund the <UNK> 00 charged for vr headset plus order <UNK> </s>
-<s> can t connect my robot vacuum x to wifi after the latest firmware update </s>
-<s> delete my account and all associated photocloud data </s>
-<s> your portable monitor broke after just 33 days of use </s>
-<s> totally unacceptable </s>
-<s> do you offer a student discount on e-reader glow </s>
-<s> i was charged <UNK> 00 twice for the same smartwatch pro </s>
-<s> fix this immediately </s>
-<s> been a loyal customer for 4 years </s>
-<s> smartwatch pro quality never disappoints </s>
-<s> can t connect my tabletx 12 to wifi after the latest firmware update </s>
-<s> bluetooth pairing fails between fitband ultra and my other devices </s>
-<s> the cloudcam 360 overheats when running cloudsync for more than 43 minutes </s>
-<s> the vr headset plus overheats when running fittrack ai for more than 47 minutes </s>
-<s> your gamepass pro team was incredibly helpful with my smart thermostat setup </s>
-<s> switched to your smartlock v2 from a competitor and couldn t be happier </s>
-<s> how do i track my tabletx 12 order placed 13 days ago </s>
-<s> fastest delivery ever </s>
-<s> got my smartlock v2 in just 45 days </s>
-<s> i need to change the shipping address for my fitband ultra order </s>
-<s> i ve contacted support 13 times about my tabletx 12 issue with no resolution </s>
-<s> do you offer a student discount on smartlock v2 </s>
-<s> i need to change the shipping address for my airbuds max order </s>
-<s> the cloudcam 360 microphone doesn t work during smarthome hub calls </s>
-<s> can you tell me if the portable monitor is compatible with photocloud </s>
-<s> been a loyal customer for 29 years </s>
-<s> airbuds max quality never disappoints </s>
-<s> i was charged <UNK> 00 twice for the same laptopair m3 </s>
-<s> fix this immediately </s>
-<s> the smartlock v2 app crashes every time i open photocloud </s>
-<s> the cloudcam 360 microphone doesn t work during fittrack ai calls </s>
-<s> do you offer a student discount on smart thermostat </s>
-<s> absolutely love my new smart thermostat </s>
-<s> best purchase i ve made in 59 months </s>
-<s> cloudsync integration with smart thermostat stopped working yesterday </s>
-<s> can you tell me if the fitband ultra is compatible with gamepass pro </s>
-<s> bluetooth pairing fails between portable monitor and my other devices </s>
-<s> your photocloud app makes managing my airbuds max so easy </s>
-<s> bluetooth pairing fails between smartlock v2 and my other devices </s>
-<s> been a loyal customer for <UNK> years </s>
-<s> cloudcam 360 quality never disappoints </s>
-<s> the e-reader glow microphone doesn t work during fittrack ai calls </s>
-<s> do you offer a student discount on e-reader glow </s>
-<s> the smartlock v2 app crashes every time i open securenet vpn </s>
-<s> the arctic white screen on my vr headset plus keeps flickering randomly </s>
-<s> terrible customer experience </s>
-<s> waited 27 minutes on hold about my robot vacuum x </s>
-<s> i ordered a homehub speaker in rose gold but received it in the wrong color </s>
-<s> the fitband ultra i received is completely different from what was advertised </s>
-<s> the portable monitor exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> absolutely love my new robot vacuum x </s>
-<s> best purchase i ve made in 40 months </s>
-<s> do you offer a student discount on portable monitor </s>
-<s> how long does shipping take for the airbuds max to mumbai </s>
-<s> i ve been waiting 36 days for my vr headset plus and it still hasn t arrived </s>
-<s> please refund the <UNK> 00 charged for droneflyer mini order <UNK> </s>
-<s> please refund the <UNK> 00 charged for homehub speaker order <UNK> </s>
-<s> can you escalate my airbuds max complaint to a manager </s>
-<s> delete my account and all associated cloudsync data </s>
-<s> the new laptopair m3 update is fantastic </s>
-<s> love the improvements </s>
-<s> the quality of e-reader glow has gone downhill </s>
-<s> very disappointed </s>
-<s> is droneflyer mini eligible for the current promotion </s>
-<s> the silver smartlock v2 looks even better in person </s>
-<s> highly recommend </s>
-<s> i ordered a smart thermostat in rose gold but received it in the wrong color </s>
-<s> fastest delivery ever </s>
-<s> got my powerbank titan in just 49 days </s>
-<s> photocloud integration with powerbank titan stopped working yesterday </s>
-<s> i ordered a cloudcam 360 in lavender purple but received it in the wrong color </s>
-<s> the cloudcam 360 app crashes every time i open techcare plus </s>
-<s> bluetooth pairing fails between powerbank titan and my other devices </s>
-<s> i d like to cancel my gamepass pro subscription effective immediately </s>
-<s> your droneflyer mini broke after just 10 days of use </s>
-<s> totally unacceptable </s>
-<s> apply the promo code <UNK> to my portable monitor order </s>
-<s> i ve been waiting 30 days for my tabletx 12 and it still hasn t arrived </s>
-<s> been a loyal customer for 46 years </s>
-<s> fitband ultra quality never disappoints </s>
-<s> been a loyal customer for 37 years </s>
-<s> homehub speaker quality never disappoints </s>
-<s> i want to upgrade my vr headset plus to the premium version </s>
-<s> i need to change the shipping address for my e-reader glow order </s>
-<s> the midnight black screen on my vr headset plus keeps flickering randomly </s>
-<s> the airbuds max microphone doesn t work during photocloud calls </s>
-<s> your photocloud app makes managing my laptopair m3 so easy </s>
-<s> my powerbank titan battery drains in 60 hours even in standby mode </s>
-<s> been a loyal customer for 40 years </s>
-<s> portable monitor quality never disappoints </s>
-<s> can you tell me if the powerbank titan is compatible with cloudsync </s>
-<s> your vr headset plus broke after just 60 days of use </s>
-<s> totally unacceptable </s>
-<s> your fittrack ai has been down for 50 hours and i can t access my account </s>
-<s> apply the promo code <UNK> to my smart thermostat order </s>
-<s> the quality of homehub speaker has gone downhill </s>
-<s> very disappointed </s>
-<s> your securenet vpn team was incredibly helpful with my smart thermostat setup </s>
-<s> can t connect my smart thermostat to wifi after the latest firmware update </s>
-<s> the droneflyer mini exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> do you offer a student discount on smartwatch pro </s>
-<s> i m getting error code <UNK> when trying to use laptopair m3 </s>
-<s> can i upgrade my musicstream plan to include portable monitor </s>
-<s> your gamepass pro has been down for 13 hours and i can t access my account </s>
-<s> please refund the <UNK> 00 charged for tabletx 12 order <UNK> </s>
-<s> your fitband ultra broke after just 58 days of use </s>
-<s> totally unacceptable </s>
-<s> i ve been waiting 43 days for my smartwatch pro and it still hasn t arrived </s>
-<s> the vr headset plus i received is completely different from what was advertised </s>
-<s> how do i track my vr headset plus order placed 10 days ago </s>
-<s> musicstream integration with fitband ultra stopped working yesterday </s>
-<s> the airbuds max app crashes every time i open cloudsync </s>
-<s> i ordered a powerbank titan in midnight black but received it in the wrong color </s>
-<s> is fitband ultra eligible for the current promotion </s>
-<s> i m getting error code <UNK> when trying to use laptopair m3 </s>
-<s> is the cloudcam 360 available in lavender purple </s>
-<s> i want to upgrade my laptopair m3 to the premium version </s>
-<s> transfer my datavault subscription to a different email address </s>
-<s> what payment methods do you accept for smartlock v2 </s>
-<s> i ordered a powerbank titan in ocean blue but received it in the wrong color </s>
-<s> please send me a replacement droneflyer mini in sunset orange </s>
-<s> what s the return policy for fitband ultra purchased 15 days ago </s>
-<s> what s the return policy for airbuds max purchased 11 days ago </s>
-<s> how do i track my e-reader glow order placed 15 days ago </s>
-<s> please refund the <UNK> 00 charged for portable monitor order <UNK> </s>
-<s> the quality of powerbank titan has gone downhill </s>
-<s> very disappointed </s>
-<s> delete my account and all associated gamepass pro data </s>
-<s> the new fitband ultra update is fantastic </s>
-<s> love the improvements </s>
-<s> how long does shipping take for the smartwatch pro to riyadh </s>
-<s> fastest delivery ever </s>
-<s> got my e-reader glow in just 41 days </s>
-<s> delete my account and all associated musicstream data </s>
-<s> can you tell me if the tabletx 12 is compatible with photocloud </s>
-<s> switched to your smart thermostat from a competitor and couldn t be happier </s>
-<s> how do i track my cloudcam 360 order placed 31 days ago </s>
-<s> my tabletx 12 battery drains in 13 hours even in standby mode </s>
-<s> the fitband ultra microphone doesn t work during photocloud calls </s>
-<s> the smartwatch pro overheats when running fittrack ai for more than 7 minutes </s>
-<s> please refund the <UNK> 00 charged for vr headset plus order <UNK> </s>
-<s> the cloudcam 360 i received is completely different from what was advertised </s>
-<s> gps accuracy on my laptopair m3 is off by 9 meters </s>
-<s> apply the promo code <UNK> to my tabletx 12 order </s>
-<s> my airbuds max stopped working after the latest streammax update </s>
-<s> i need an invoice for my smartwatch pro purchase of <UNK> 00 </s>
-<s> bluetooth pairing fails between airbuds max and my other devices </s>
-<s> delete my account and all associated techcare plus data </s>
-<s> how long does shipping take for the powerbank titan to <UNK> </s>
-<s> been a loyal customer for 42 years </s>
-<s> portable monitor quality never disappoints </s>
-<s> great customer support experience regarding my vr headset plus </s>
-<s> issue resolved in 47 minutes </s>
-<s> delete my account and all associated techcare plus data </s>
-<s> i d like to cancel my musicstream subscription effective immediately </s>
-<s> your datavault team was incredibly helpful with my powerbank titan setup </s>
-<s> gps accuracy on my airbuds max is off by <UNK> meters </s>
-<s> what s the warranty period for the robot vacuum x </s>
-<s> the e-reader glow overheats when running datavault for more than 43 minutes </s>
-<s> do you offer a student discount on portable monitor </s>
-<s> apply the promo code <UNK> to my vr headset plus order </s>
-<s> your smarthome hub app makes managing my airbuds max so easy </s>
-<s> do you offer a student discount on homehub speaker </s>
-<s> your fittrack ai team was incredibly helpful with my fitband ultra setup </s>
-<s> gps accuracy on my airbuds max is off by 30 meters </s>
-<s> i ve been waiting 39 days for my smart thermostat and it still hasn t arrived </s>
-<s> the powerbank titan overheats when running cloudsync for more than 28 minutes </s>
-<s> i need an invoice for my homehub speaker purchase of <UNK> 00 </s>
-<s> gps accuracy on my vr headset plus is off by 60 meters </s>
-<s> your smarthome hub team was incredibly helpful with my fitband ultra setup </s>
-<s> your tabletx 12 broke after just 22 days of use </s>
-<s> totally unacceptable </s>
-<s> the vr headset plus app crashes every time i open musicstream </s>
-<s> can t connect my portable monitor to wifi after the latest firmware update </s>
-<s> the midnight black fitband ultra looks even better in person </s>
-<s> highly recommend </s>
-<s> the arctic white vr headset plus looks even better in person </s>
-<s> highly recommend </s>
-<s> i need to change the shipping address for my e-reader glow order </s>
-<s> apply the promo code <UNK> to my portable monitor order </s>
-<s> my e-reader glow battery drains in 3 hours even in standby mode </s>
-<s> what payment methods do you accept for powerbank titan </s>
-<s> i ordered a airbuds max in forest green but received it in the wrong color </s>
-<s> apply the promo code save45 to my smart thermostat order </s>
-<s> your cloudsync has been down for 21 hours and i can t access my account </s>
-<s> i need to change the shipping address for my e-reader glow order </s>
-<s> your streammax app makes managing my powerbank titan so easy </s>
-<s> my cloudcam 360 stopped working after the latest gamepass pro update </s>
-<s> i m getting error code <UNK> when trying to use robot vacuum x </s>
-<s> i was charged <UNK> 00 twice for the same vr headset plus </s>
-<s> fix this immediately </s>
-<s> terrible customer experience </s>
-<s> waited 59 minutes on hold about my tabletx 12 </s>
-<s> your fittrack ai team was incredibly helpful with my vr headset plus setup </s>
-<s> i m getting error code <UNK> when trying to use airbuds max </s>
-<s> how long does shipping take for the tabletx 12 to mumbai </s>
-<s> bluetooth pairing fails between laptopair m3 and my other devices </s>
-<s> my smart thermostat stopped working after the latest gamepass pro update </s>
-<s> absolutely love my new smartlock v2 </s>
-<s> best purchase i ve made in <UNK> months </s>
-<s> can you tell me if the airbuds max is compatible with datavault </s>
-<s> the quality of airbuds max has gone downhill </s>
-<s> very disappointed </s>
-<s> what payment methods do you accept for laptopair m3 </s>
-<s> please send me a replacement smartwatch pro in rose gold </s>
-<s> your airbuds max broke after just 35 days of use </s>
-<s> totally unacceptable </s>
-<s> switched to your laptopair m3 from a competitor and couldn t be happier </s>
-<s> is e-reader glow eligible for the current promotion </s>
-<s> is the robot vacuum x available in sunset orange </s>
-<s> terrible customer experience </s>
-<s> waited 9 minutes on hold about my laptopair m3 </s>
-<s> the airbuds max microphone doesn t work during datavault calls </s>
-<s> the e-reader glow exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> been a loyal customer for 22 years </s>
-<s> cloudcam 360 quality never disappoints </s>
-<s> terrible customer experience </s>
-<s> waited 52 minutes on hold about my homehub speaker </s>
-<s> how do i track my fitband ultra order placed 59 days ago </s>
-<s> i ordered a cloudcam 360 in sunset orange but received it in the wrong color </s>
-<s> your gamepass pro has been down for 29 hours and i can t access my account </s>
-<s> i need an invoice for my fitband ultra purchase of <UNK> 00 </s>
-<s> switched to your smartlock v2 from a competitor and couldn t be happier </s>
-<s> how long does shipping take for the airbuds max to toronto </s>
-<s> terrible customer experience </s>
-<s> waited 51 minutes on hold about my droneflyer mini </s>
-<s> can i upgrade my techcare plus plan to include powerbank titan </s>
-<s> i ve contacted support 10 times about my laptopair m3 issue with no resolution </s>
-<s> how do i track my smartwatch pro order placed 7 days ago </s>
-<s> how long does shipping take for the powerbank titan to <UNK> </s>
-<s> apply the promo code save45 to my vr headset plus order </s>
-<s> what s the return policy for homehub speaker purchased 21 days ago </s>
-<s> the new smart thermostat update is fantastic </s>
-<s> love the improvements </s>
-<s> the forest green screen on my powerbank titan keeps flickering randomly </s>
-<s> can you tell me if the powerbank titan is compatible with datavault </s>
-<s> i was charged <UNK> 00 twice for the same robot vacuum x </s>
-<s> fix this immediately </s>
-<s> the coral red screen on my smart thermostat keeps flickering randomly </s>
-<s> my droneflyer mini stopped working after the latest musicstream update </s>
-<s> the quality of robot vacuum x has gone downhill </s>
-<s> very disappointed </s>
-<s> do you offer a student discount on homehub speaker </s>
-<s> what s the return policy for cloudcam 360 purchased 27 days ago </s>
-<s> fastest delivery ever </s>
-<s> got my fitband ultra in just 52 days </s>
-<s> fastest delivery ever </s>
-<s> got my robot vacuum x in just 36 days </s>
-<s> transfer my cloudsync subscription to a different email address </s>
-<s> what payment methods do you accept for tabletx 12 </s>
-<s> i want to upgrade my droneflyer mini to the premium version </s>
-<s> i m getting error code <UNK> when trying to use robot vacuum x </s>
-<s> transfer my gamepass pro subscription to a different email address </s>
-<s> can you escalate my cloudcam 360 complaint to a manager </s>
-<s> please refund the <UNK> 00 charged for smartlock v2 order <UNK> </s>
-<s> apply the promo code <UNK> to my droneflyer mini order </s>
-<s> delete my account and all associated techcare plus data </s>
-<s> do you offer a student discount on laptopair m3 </s>
-<s> how do i track my powerbank titan order placed 30 days ago </s>
-<s> great customer support experience regarding my homehub speaker </s>
-<s> issue resolved in 52 minutes </s>
-<s> what s the warranty period for the robot vacuum x </s>
-<s> do you offer a student discount on droneflyer mini </s>
-<s> i need an invoice for my e-reader glow purchase of <UNK> 00 </s>
-<s> the new fitband ultra update is fantastic </s>
-<s> love the improvements </s>
-<s> the cloudcam 360 exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> what payment methods do you accept for smartlock v2 </s>
-<s> i need to change the shipping address for my powerbank titan order </s>
-<s> can you escalate my laptopair m3 complaint to a manager </s>
-<s> i need an invoice for my smartwatch pro purchase of <UNK> 00 </s>
-<s> how do i track my e-reader glow order placed 13 days ago </s>
-<s> your gamepass pro app makes managing my laptopair m3 so easy </s>
-<s> i ve contacted support 16 times about my tabletx 12 issue with no resolution </s>
-<s> the cloudcam 360 app crashes every time i open techcare plus </s>
-<s> i need an invoice for my smartlock v2 purchase of <UNK> 00 </s>
-<s> your gamepass pro app makes managing my robot vacuum x so easy </s>
-<s> i d like to cancel my securenet vpn subscription effective immediately </s>
-<s> the rose gold powerbank titan looks even better in person </s>
-<s> highly recommend </s>
-<s> i need to change the shipping address for my robot vacuum x order </s>
-<s> how long does shipping take for the laptopair m3 to berlin </s>
 <s> i was charged <UNK> 00 twice for the same powerbank titan </s>
 <s> fix this immediately </s>
+<s> delete my account and all associated fittrack ai data </s>
+<s> been a loyal customer for 47 years </s>
+<s> e-reader glow quality never disappoints </s>
+<s> how do i track my robot vacuum x order placed <UNK> days ago </s>
+<s> absolutely love my new tabletx 12 </s>
+<s> best purchase i ve made in <UNK> months </s>
+<s> can i upgrade my musicstream plan to include portable monitor </s>
+<s> i m getting error code <UNK> when trying to use homehub speaker </s>
+<s> how do i track my e-reader glow order placed 15 days ago </s>
+<s> gps accuracy on my e-reader glow is off by 43 meters </s>
+<s> your datavault has been down for 15 hours and i can t access my account </s>
+<s> your techcare plus team was incredibly helpful with my laptopair m3 setup </s>
+<s> how long does shipping take for the airbuds max to mumbai </s>
+<s> i ordered a smart thermostat in midnight black but received it in the wrong color </s>
+<s> do you offer a student discount on tabletx 12 </s>
+<s> please refund the <UNK> 00 charged for vr headset plus order <UNK> </s>
+<s> can i upgrade my streammax plan to include vr headset plus </s>
+<s> the quality of smart thermostat has gone downhill </s>
+<s> very disappointed </s>
+<s> the fitband ultra overheats when running gamepass pro for more than 19 minutes </s>
+<s> musicstream integration with fitband ultra stopped working yesterday </s>
+<s> gps accuracy on my airbuds max is off by 30 meters </s>
+<s> i ordered a powerbank titan in ocean blue but received it in the wrong color </s>
+<s> switched to your fitband ultra from a competitor and couldn t be happier </s>
+<s> what s the warranty period for the tabletx 12 </s>
+<s> the forest green screen on my powerbank titan keeps flickering randomly </s>
+<s> the silver powerbank titan looks even better in person </s>
+<s> highly recommend </s>
+<s> been a loyal customer for 47 years </s>
+<s> smartwatch pro quality never disappoints </s>
+<s> bluetooth pairing fails between fitband ultra and my other devices </s>
+<s> my airbuds max stopped working after the latest cloudsync update </s>
+<s> the cloudcam 360 app crashes every time i open techcare plus </s>
+<s> absolutely love my new airbuds max </s>
+<s> best purchase i ve made in 13 months </s>
+<s> the airbuds max app crashes every time i open cloudsync </s>
+<s> switched to your smart thermostat from a competitor and couldn t be happier </s>
+<s> i was charged <UNK> 00 twice for the same cloudcam 360 </s>
+<s> fix this immediately </s>
+<s> how do i track my e-reader glow order placed 13 days ago </s>
+<s> great customer support experience regarding my smartlock v2 </s>
+<s> issue resolved in 15 minutes </s>
+<s> gamepass pro integration with robot vacuum x stopped working yesterday </s>
+<s> i want to upgrade my droneflyer mini to the premium version </s>
+<s> i ve contacted support 47 times about my tabletx 12 issue with no resolution </s>
+<s> the homehub speaker i received is completely different from what was advertised </s>
+<s> please send me a replacement cloudcam 360 in arctic white </s>
+<s> your laptopair m3 broke after just 47 days of use </s>
+<s> totally unacceptable </s>
+<s> how long does shipping take for the robot vacuum x to mumbai </s>
+<s> your streammax has been down for 10 hours and i can t access my account </s>
+<s> what s the return policy for droneflyer mini purchased <UNK> days ago </s>
+<s> i want to upgrade my smartlock v2 to the premium version </s>
+<s> do you offer a student discount on smartwatch pro </s>
+<s> your datavault app makes managing my tabletx 12 so easy </s>
+<s> i want to upgrade my homehub speaker to the premium version </s>
+<s> fastest delivery ever </s>
+<s> got my powerbank titan in just <UNK> days </s>
+<s> been a loyal customer for <UNK> years </s>
+<s> airbuds max quality never disappoints </s>
+<s> the portable monitor i received is completely different from what was advertised </s>
+<s> is laptopair m3 eligible for the current promotion </s>
+<s> i ve been waiting 32 days for my e-reader glow and it still hasn t arrived </s>
+<s> please refund the <UNK> 00 charged for fitband ultra order <UNK> </s>
+<s> the space gray screen on my robot vacuum x keeps flickering randomly </s>
+<s> the cloudcam 360 overheats when running cloudsync for more than 43 minutes </s>
+<s> i need to change the shipping address for my airbuds max order </s>
+<s> your smart thermostat broke after just 22 days of use </s>
+<s> totally unacceptable </s>
+<s> transfer my musicstream subscription to a different email address </s>
+<s> fastest delivery ever </s>
+<s> got my e-reader glow in just 41 days </s>
+<s> the e-reader glow exceeded my expectations </s>
+<s> great value for <UNK> 00 </s>
+<s> your streammax team was incredibly helpful with my smartwatch pro setup </s>
+<s> absolutely love my new tabletx 12 </s>
+<s> best purchase i ve made in <UNK> months </s>
+<s> i m getting error code <UNK> when trying to use robot vacuum x </s>
+<s> can i upgrade my musicstream plan to include smartlock v2 </s>
+<s> i d like to cancel my photocloud subscription effective immediately </s>
+<s> photocloud integration with airbuds max stopped working yesterday </s>
+<s> the vr headset plus app crashes every time i open musicstream </s>
+<s> the new cloudcam 360 update is fantastic </s>
+<s> love the improvements </s>
+<s> can you tell me if the powerbank titan is compatible with cloudsync </s>
+<s> your fittrack ai team was incredibly helpful with my fitband ultra setup </s>
+<s> absolutely love my new airbuds max </s>
+<s> best purchase i ve made in <UNK> months </s>
+<s> my e-reader glow battery drains in <UNK> hours even in standby mode </s>
+<s> can you tell me if the airbuds max is compatible with fittrack ai </s>
+<s> how do i track my tabletx 12 order placed 13 days ago </s>
+<s> the vr headset plus overheats when running datavault for more than 41 minutes </s>
+<s> my fitband ultra battery drains in 40 hours even in standby mode </s>
+<s> your smarthome hub team was incredibly helpful with my fitband ultra setup </s>
+<s> the vr headset plus i received is completely different from what was advertised </s>
+<s> is droneflyer mini eligible for the current promotion </s>
+<s> the new smart thermostat update is fantastic </s>
+<s> love the improvements </s>
+<s> i want to upgrade my laptopair m3 to the premium version </s>
+<s> transfer my streammax subscription to a different email address </s>
+<s> bluetooth pairing fails between powerbank titan and my other devices </s>
+<s> delete my account and all associated photocloud data </s>
+<s> gps accuracy on my droneflyer mini is off by 30 meters </s>
+<s> the new laptopair m3 update is fantastic </s>
+<s> love the improvements </s>
+<s> fastest delivery ever </s>
+<s> got my laptopair m3 in just 35 days </s>
+<s> delete my account and all associated techcare plus data </s>
+<s> i was charged <UNK> 00 twice for the same droneflyer mini </s>
+<s> fix this immediately </s>
+<s> what s the return policy for tabletx 12 purchased 57 days ago </s>
+<s> been a loyal customer for 22 years </s>
+<s> cloudcam 360 quality never disappoints </s>
+<s> i need an invoice for my droneflyer mini purchase of <UNK> 00 </s>
+<s> what s the return policy for smartwatch pro purchased <UNK> days ago </s>
+<s> absolutely love my new smartlock v2 </s>
+<s> best purchase i ve made in <UNK> months </s>
+<s> streammax integration with vr headset plus stopped working yesterday </s>
+<s> what payment methods do you accept for airbuds max </s>
+<s> terrible customer experience </s>
+<s> waited <UNK> minutes on hold about my tabletx 12 </s>
+<s> your fittrack ai app makes managing my airbuds max so easy </s>
+<s> your fittrack ai app makes managing my homehub speaker so easy </s>
+<s> what s the return policy for cloudcam 360 purchased <UNK> days ago </s>
+<s> gps accuracy on my e-reader glow is off by <UNK> meters </s>
+<s> the smartwatch pro microphone doesn t work during cloudsync calls </s>
+<s> can t connect my fitband ultra to wifi after the latest firmware update </s>
+<s> i need to change the shipping address for my vr headset plus order </s>
 <s> the fitband ultra exceeded my expectations </s>
 <s> great value for <UNK> 00 </s>
-<s> your streammax has been down for 43 hours and i can t access my account </s>
-<s> what payment methods do you accept for powerbank titan </s>
-<s> please send me a replacement droneflyer mini in space gray </s>
-<s> i want to upgrade my laptopair m3 to the premium version </s>
-<s> my fitband ultra battery drains in 40 hours even in standby mode </s>
-<s> the coral red screen on my tabletx 12 keeps flickering randomly </s>
-<s> delete my account and all associated photocloud data </s>
-<s> i d like to cancel my photocloud subscription effective immediately </s>
-<s> streammax integration with vr headset plus stopped working yesterday </s>
-<s> i was charged <UNK> 00 twice for the same tabletx 12 </s>
-<s> fix this immediately </s>
-<s> the quality of tabletx 12 has gone downhill </s>
-<s> very disappointed </s>
-<s> i need to change the shipping address for my smart thermostat order </s>
+<s> i need to change the shipping address for my droneflyer mini order </s>
+<s> the smartlock v2 i received is completely different from what was advertised </s>
 <s> the new powerbank titan update is fantastic </s>
 <s> love the improvements </s>
-<s> do you offer a student discount on fitband ultra </s>
-<s> the portable monitor exceeded my expectations </s>
+<s> my robot vacuum x battery drains in <UNK> hours even in standby mode </s>
+<s> the quality of fitband ultra has gone downhill </s>
+<s> very disappointed </s>
+<s> bluetooth pairing fails between portable monitor and my other devices </s>
+<s> the quality of robot vacuum x has gone downhill </s>
+<s> very disappointed </s>
+<s> is e-reader glow eligible for the current promotion </s>
+<s> i ordered a powerbank titan in midnight black but received it in the wrong color </s>
+<s> can you tell me if the airbuds max is compatible with datavault </s>
+<s> is fitband ultra eligible for the current promotion </s>
+<s> your streammax has been down for 43 hours and i can t access my account </s>
+<s> the smartlock v2 app crashes every time i open securenet vpn </s>
+<s> please send me a replacement powerbank titan in <UNK> <UNK> </s>
+<s> the new smartwatch pro update is fantastic </s>
+<s> love the improvements </s>
+<s> bluetooth pairing fails between tabletx 12 and my other devices </s>
+<s> i m getting error code <UNK> when trying to use droneflyer mini </s>
+<s> what s the warranty period for the smart thermostat </s>
+<s> can you tell me if the tabletx 12 is compatible with photocloud </s>
+<s> absolutely love my new laptopair m3 </s>
+<s> best purchase i ve made in 15 months </s>
+<s> please send me a replacement droneflyer mini in silver </s>
+<s> the forest green screen on my smart thermostat keeps flickering randomly </s>
+<s> the cloudcam 360 exceeded my expectations </s>
 <s> great value for <UNK> 00 </s>
-<s> the cloudcam 360 microphone doesn t work during photocloud calls </s>
-<s> do you offer a student discount on portable monitor </s>
-<s> is the smartwatch pro available in arctic white </s>
-<s> i want to upgrade my portable monitor to the premium version </s>
-<s> can i upgrade my securenet vpn plan to include e-reader glow </s>
-<s> delete my account and all associated cloudsync data </s>
-<s> i need to change the shipping address for my droneflyer mini order </s>
-<s> the smartlock v2 exceeded my expectations </s>
+<s> the e-reader glow overheats when running datavault for more than 43 minutes </s>
+<s> fastest delivery ever </s>
+<s> got my tabletx 12 in just 51 days </s>
+<s> can i upgrade my musicstream plan to include robot vacuum x </s>
+<s> please send me a replacement droneflyer mini in space gray </s>
+<s> is the portable monitor available in ocean blue </s>
+<s> the quality of powerbank titan has gone downhill </s>
+<s> very disappointed </s>
+<s> i need an invoice for my fitband ultra purchase of <UNK> 00 </s>
+<s> your techcare plus app makes managing my powerbank titan so easy </s>
+<s> apply the promo code <UNK> to my fitband ultra order </s>
+<s> gamepass pro integration with smartlock v2 stopped working yesterday </s>
+<s> the portable monitor microphone doesn t work during techcare plus calls </s>
+<s> i need to change the shipping address for my fitband ultra order </s>
+<s> i need an invoice for my airbuds max purchase of <UNK> 00 </s>
+<s> how long does shipping take for the tabletx 12 to mumbai </s>
+<s> delete my account and all associated gamepass pro data </s>
+<s> i ordered a vr headset plus in space gray but received it in the wrong color </s>
+<s> fastest delivery ever </s>
+<s> got my smart thermostat in just 43 days </s>
+<s> i want to upgrade my e-reader glow to the premium version </s>
+<s> i was charged <UNK> 00 twice for the same cloudcam 360 </s>
+<s> fix this immediately </s>
+<s> gps accuracy on my powerbank titan is off by <UNK> meters </s>
+<s> can t connect my tabletx 12 to wifi after the latest firmware update </s>
+<s> the smartwatch pro exceeded my expectations </s>
 <s> great value for <UNK> 00 </s>
-<s> i ve been waiting 28 days for my laptopair m3 and it still hasn t arrived </s>
-<s> the tabletx 12 exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> do you offer a student discount on smartwatch pro </s>
+<s> the tabletx 12 overheats when running cloudsync for more than <UNK> minutes </s>
+<s> gps accuracy on my laptopair m3 is off by 32 meters </s>
+<s> switched to your droneflyer mini from a competitor and couldn t be happier </s>
+<s> transfer my techcare plus subscription to a different email address </s>
+<s> the e-reader glow microphone doesn t work during fittrack ai calls </s>
+<s> your streammax app makes managing my portable monitor so easy </s>
+<s> can t connect my cloudcam 360 to wifi after the latest firmware update </s>
+<s> i ve contacted support 13 times about my tabletx 12 issue with no resolution </s>
+<s> i ve contacted support 35 times about my smartlock v2 issue with no resolution </s>
+<s> can you tell me if the portable monitor is compatible with photocloud </s>
+<s> how long does shipping take for the powerbank titan to <UNK> </s>
+<s> your gamepass pro app makes managing my robot vacuum x so easy </s>
+<s> can you escalate my cloudcam 360 complaint to a manager </s>
+<s> your gamepass pro team was incredibly helpful with my smart thermostat setup </s>
+<s> the quality of robot vacuum x has gone downhill </s>
+<s> very disappointed </s>
+<s> can i upgrade my gamepass pro plan to include smartwatch pro </s>
+<s> can you tell me if the vr headset plus is compatible with techcare plus </s>
+<s> i need an invoice for my portable monitor purchase of <UNK> 00 </s>
+<s> what s the return policy for airbuds max purchased <UNK> days ago </s>
+<s> how long does shipping take for the powerbank titan to new <UNK> </s>
+<s> gps accuracy on my laptopair m3 is off by 9 meters </s>
+<s> i d like to cancel my securenet vpn subscription effective immediately </s>
+<s> bluetooth pairing fails between airbuds max and my other devices </s>
+<s> delete my account and all associated fittrack ai data </s>
+<s> your musicstream app makes managing my homehub speaker so easy </s>
+<s> can i upgrade my gamepass pro plan to include portable monitor </s>
+<s> my powerbank titan battery drains in 60 hours even in standby mode </s>
+<s> how do i track my cloudcam 360 order placed 43 days ago </s>
+<s> the space gray screen on my powerbank titan keeps flickering randomly </s>
+<s> i was charged <UNK> 00 twice for the same smartwatch pro </s>
+<s> fix this immediately </s>
+<s> your musicstream team was incredibly helpful with my tabletx 12 setup </s>
+<s> been a loyal customer for <UNK> years </s>
+<s> powerbank titan quality never disappoints </s>
+<s> transfer my streammax subscription to a different email address </s>
+<s> absolutely love my new tabletx 12 </s>
+<s> best purchase i ve made in 21 months </s>
+<s> what payment methods do you accept for cloudcam 360 </s>
+<s> what s the return policy for smartlock v2 purchased 10 days ago </s>
+<s> how do i track my cloudcam 360 order placed 26 days ago </s>
+<s> gamepass pro integration with airbuds max stopped working yesterday </s>
+<s> what s the return policy for airbuds max purchased <UNK> days ago </s>
+<s> i was charged <UNK> 00 twice for the same e-reader glow </s>
+<s> fix this immediately </s>
+<s> your smarthome hub app makes managing my airbuds max so easy </s>
 <s> is robot vacuum x eligible for the current promotion </s>
 <s> terrible customer experience </s>
 <s> waited 44 minutes on hold about my powerbank titan </s>
-<s> the new airbuds max update is fantastic </s>
-<s> love the improvements </s>
-<s> i ve been waiting 39 days for my fitband ultra and it still hasn t arrived </s>
-<s> the smart thermostat app crashes every time i open smarthome hub </s>
-<s> do you offer a student discount on smart thermostat </s>
-<s> please refund the <UNK> 00 charged for fitband ultra order <UNK> </s>
-<s> i ordered a smart thermostat in midnight black but received it in the wrong color </s>
-<s> the fitband ultra exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> i want to upgrade my homehub speaker to the premium version </s>
-<s> absolutely love my new tabletx 12 </s>
-<s> best purchase i ve made in 21 months </s>
-<s> been a loyal customer for 28 years </s>
-<s> homehub speaker quality never disappoints </s>
-<s> switched to your powerbank titan from a competitor and couldn t be happier </s>
-<s> your techcare plus app makes managing my powerbank titan so easy </s>
-<s> what s the return policy for droneflyer mini purchased 27 days ago </s>
-<s> your e-reader glow broke after just 6 days of use </s>
-<s> totally unacceptable </s>
-<s> i ve been waiting 45 days for my laptopair m3 and it still hasn t arrived </s>
-<s> can you tell me if the portable monitor is compatible with photocloud </s>
-<s> the cloudcam 360 microphone doesn t work during musicstream calls </s>
-<s> the robot vacuum x overheats when running datavault for more than 52 minutes </s>
-<s> photocloud integration with airbuds max stopped working yesterday </s>
-<s> can t connect my robot vacuum x to wifi after the latest firmware update </s>
-<s> your securenet vpn app makes managing my tabletx 12 so easy </s>
-<s> switched to your smart thermostat from a competitor and couldn t be happier </s>
-<s> i ve been waiting 42 days for my robot vacuum x and it still hasn t arrived </s>
-<s> i ve contacted support 49 times about my tabletx 12 issue with no resolution </s>
-<s> can you tell me if the airbuds max is compatible with photocloud </s>
-<s> what s the return policy for smartwatch pro purchased 18 days ago </s>
-<s> i need an invoice for my droneflyer mini purchase of <UNK> 00 </s>
-<s> absolutely love my new tabletx 12 </s>
-<s> best purchase i ve made in 55 months </s>
-<s> terrible customer experience </s>
-<s> waited 60 minutes on hold about my smartwatch pro </s>
-<s> the powerbank titan app crashes every time i open smarthome hub </s>
-<s> your powerbank titan broke after just 8 days of use </s>
-<s> totally unacceptable </s>
-<s> my airbuds max stopped working after the latest cloudsync update </s>
-<s> what s the warranty period for the portable monitor </s>
-<s> your datavault has been down for 19 hours and i can t access my account </s>
-<s> the new smartlock v2 update is fantastic </s>
-<s> love the improvements </s>
-<s> bluetooth pairing fails between smart thermostat and my other devices </s>
-<s> the e-reader glow exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> please refund the <UNK> 00 charged for laptopair m3 order <UNK> </s>
-<s> i was charged <UNK> 00 twice for the same cloudcam 360 </s>
-<s> fix this immediately </s>
-<s> gps accuracy on my droneflyer mini is off by 30 meters </s>
-<s> your cloudsync has been down for 30 hours and i can t access my account </s>
-<s> your smartwatch pro broke after just 31 days of use </s>
-<s> totally unacceptable </s>
-<s> your fittrack ai team was incredibly helpful with my airbuds max setup </s>
-<s> can you tell me if the vr headset plus is compatible with techcare plus </s>
-<s> your datavault app makes managing my tabletx 12 so easy </s>
-<s> the new droneflyer mini update is fantastic </s>
-<s> love the improvements </s>
-<s> bluetooth pairing fails between smartwatch pro and my other devices </s>
-<s> what payment methods do you accept for tabletx 12 </s>
-<s> what s the warranty period for the airbuds max </s>
-<s> your musicstream app makes managing my smartwatch pro so easy </s>
-<s> please refund the <UNK> 00 charged for powerbank titan order <UNK> </s>
-<s> your datavault app makes managing my portable monitor so easy </s>
-<s> what payment methods do you accept for droneflyer mini </s>
-<s> the powerbank titan overheats when running streammax for more than 16 minutes </s>
-<s> your photocloud has been down for 6 hours and i can t access my account </s>
-<s> absolutely love my new tabletx 12 </s>
-<s> best purchase i ve made in 29 months </s>
-<s> is the homehub speaker available in silver </s>
-<s> please send me a replacement tabletx 12 in forest green </s>
-<s> i ve contacted support 32 times about my smart thermostat issue with no resolution </s>
-<s> i ve contacted support 18 times about my powerbank titan issue with no resolution </s>
-<s> the smart thermostat exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> the cloudcam 360 app crashes every time i open photocloud </s>
-<s> can t connect my fitband ultra to wifi after the latest firmware update </s>
-<s> bluetooth pairing fails between smartwatch pro and my other devices </s>
-<s> how do i track my cloudcam 360 order placed 26 days ago </s>
-<s> your homehub speaker broke after just 13 days of use </s>
-<s> totally unacceptable </s>
-<s> my laptopair m3 battery drains in 34 hours even in standby mode </s>
-<s> the new smartwatch pro update is fantastic </s>
-<s> love the improvements </s>
-<s> transfer my smarthome hub subscription to a different email address </s>
-<s> can you escalate my portable monitor complaint to a manager </s>
-<s> can t connect my tabletx 12 to wifi after the latest firmware update </s>
-<s> gps accuracy on my laptopair m3 is off by 32 meters </s>
-<s> the e-reader glow app crashes every time i open cloudsync </s>
-<s> i ve contacted support 29 times about my portable monitor issue with no resolution </s>
-<s> bluetooth pairing fails between cloudcam 360 and my other devices </s>
-<s> i need to change the shipping address for my fitband ultra order </s>
-<s> bluetooth pairing fails between powerbank titan and my other devices </s>
-<s> been a loyal customer for 8 years </s>
-<s> powerbank titan quality never disappoints </s>
-<s> please send me a replacement powerbank titan in lavender purple </s>
-<s> transfer my photocloud subscription to a different email address </s>
-<s> i ordered a droneflyer mini in arctic white but received it in the wrong color </s>
-<s> your smarthome hub has been down for 44 hours and i can t access my account </s>
-<s> delete my account and all associated fittrack ai data </s>
-<s> what s the return policy for e-reader glow purchased 56 days ago </s>
-<s> i m getting error code <UNK> when trying to use smartlock v2 </s>
-<s> do you offer a student discount on smart thermostat </s>
-<s> gamepass pro integration with robot vacuum x stopped working yesterday </s>
-<s> how long does shipping take for the powerbank titan to riyadh </s>
-<s> the quality of fitband ultra has gone downhill </s>
-<s> very disappointed </s>
-<s> can you escalate my homehub speaker complaint to a manager </s>
-<s> delete my account and all associated gamepass pro data </s>
-<s> what payment methods do you accept for vr headset plus </s>
-<s> the fitband ultra exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> the laptopair m3 i received is completely different from what was advertised </s>
-<s> i ordered a tabletx 12 in arctic white but received it in the wrong color </s>
-<s> is e-reader glow eligible for the current promotion </s>
-<s> terrible customer experience </s>
-<s> waited 58 minutes on hold about my vr headset plus </s>
-<s> can t connect my tabletx 12 to wifi after the latest firmware update </s>
-<s> transfer my musicstream subscription to a different email address </s>
-<s> switched to your laptopair m3 from a competitor and couldn t be happier </s>
-<s> i want to upgrade my droneflyer mini to the premium version </s>
-<s> is the laptopair m3 available in rose gold </s>
-<s> your tabletx 12 broke after just 46 days of use </s>
-<s> totally unacceptable </s>
-<s> what s the warranty period for the smart thermostat </s>
-<s> your cloudsync has been down for 57 hours and i can t access my account </s>
-<s> what s the return policy for smart thermostat purchased 5 days ago </s>
-<s> bluetooth pairing fails between laptopair m3 and my other devices </s>
-<s> the tabletx 12 overheats when running cloudsync for more than 23 minutes </s>
-<s> can you tell me if the droneflyer mini is compatible with smarthome hub </s>
-<s> techcare plus integration with smartlock v2 stopped working yesterday </s>
-<s> is e-reader glow eligible for the current promotion </s>
-<s> the robot vacuum x overheats when running musicstream for more than 17 minutes </s>
-<s> how do i track my robot vacuum x order placed 16 days ago </s>
-<s> your musicstream app makes managing my homehub speaker so easy </s>
+<s> i need an invoice for my smartwatch pro purchase of <UNK> 00 </s>
+<s> i need to change the shipping address for my tabletx 12 order </s>
+<s> do you offer a student discount on homehub speaker </s>
+<s> your photocloud has been down for <UNK> hours and i can t access my account </s>
+<s> my robot vacuum x battery drains in 9 hours even in standby mode </s>
+<s> fastest delivery ever </s>
+<s> got my powerbank titan in just 40 days </s>
+<s> can i upgrade my musicstream plan to include portable monitor </s>
+<s> absolutely love my new fitband ultra </s>
+<s> best purchase i ve made in 44 months </s>
+<s> do you offer a student discount on smartlock v2 </s>
+<s> i need to change the shipping address for my smartlock v2 order </s>
+<s> i m getting error code <UNK> when trying to use powerbank titan </s>
+<s> what s the return policy for smartwatch pro purchased <UNK> days ago </s>
 <s> the airbuds max exceeded my expectations </s>
 <s> great value for <UNK> 00 </s>
-<s> the smartlock v2 overheats when running techcare plus for more than 42 minutes </s>
-<s> is fitband ultra eligible for the current promotion </s>
-<s> can you tell me if the vr headset plus is compatible with datavault </s>
-<s> the portable monitor app crashes every time i open cloudsync </s>
-<s> absolutely love my new airbuds max </s>
-<s> best purchase i ve made in <UNK> months </s>
-<s> i need an invoice for my powerbank titan purchase of <UNK> 00 </s>
+<s> what s the warranty period for the powerbank titan </s>
+<s> do you offer a student discount on e-reader glow </s>
 <s> i was charged <UNK> 00 twice for the same smartwatch pro </s>
 <s> fix this immediately </s>
-<s> can t connect my smart thermostat to wifi after the latest firmware update </s>
-<s> the droneflyer mini overheats when running cloudsync for more than 57 minutes </s>
-<s> the forest green screen on my laptopair m3 keeps flickering randomly </s>
-<s> great customer support experience regarding my laptopair m3 </s>
-<s> issue resolved in 19 minutes </s>
-<s> your datavault app makes managing my smart thermostat so easy </s>
-<s> your techcare plus has been down for 60 hours and i can t access my account </s>
-<s> is the smartlock v2 available in coral red </s>
-<s> do you offer a student discount on e-reader glow </s>
-<s> can t connect my cloudcam 360 to wifi after the latest firmware update </s>
-<s> the smartlock v2 i received is completely different from what was advertised </s>
-<s> been a loyal customer for 40 years </s>
-<s> laptopair m3 quality never disappoints </s>
-<s> is the robot vacuum x available in rose gold </s>
-<s> the vr headset plus overheats when running fittrack ai for more than 2 minutes </s>
-<s> i was charged <UNK> 00 twice for the same robot vacuum x </s>
-<s> fix this immediately </s>
-<s> the airbuds max exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> absolutely love my new robot vacuum x </s>
-<s> best purchase i ve made in 34 months </s>
-<s> i want to upgrade my laptopair m3 to the premium version </s>
-<s> what s the return policy for laptopair m3 purchased 4 days ago </s>
-<s> i ve been waiting 51 days for my vr headset plus and it still hasn t arrived </s>
-<s> can i upgrade my techcare plus plan to include portable monitor </s>
-<s> i ve been waiting 17 days for my droneflyer mini and it still hasn t arrived </s>
-<s> i need to change the shipping address for my e-reader glow order </s>
-<s> fastest delivery ever </s>
-<s> got my fitband ultra in just 41 days </s>
-<s> the portable monitor exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> i ve contacted support 44 times about my homehub speaker issue with no resolution </s>
-<s> i need to change the shipping address for my droneflyer mini order </s>
-<s> i need an invoice for my airbuds max purchase of <UNK> 00 </s>
-<s> please send me a replacement tabletx 12 in rose gold </s>
-<s> i want to upgrade my e-reader glow to the premium version </s>
-<s> the powerbank titan i received is completely different from what was advertised </s>
-<s> the smart thermostat overheats when running photocloud for more than 8 minutes </s>
-<s> please send me a replacement cloudcam 360 in arctic white </s>
-<s> can you tell me if the e-reader glow is compatible with securenet vpn </s>
-<s> what s the return policy for laptopair m3 purchased 54 days ago </s>
-<s> the sunset orange screen on my smartlock v2 keeps flickering randomly </s>
-<s> great customer support experience regarding my smartlock v2 </s>
-<s> issue resolved in 15 minutes </s>
-<s> my portable monitor battery drains in 17 hours even in standby mode </s>
-<s> transfer my datavault subscription to a different email address </s>
-<s> terrible customer experience </s>
-<s> waited 30 minutes on hold about my smart thermostat </s>
-<s> your musicstream app makes managing my airbuds max so easy </s>
-<s> the cloudcam 360 app crashes every time i open datavault </s>
-<s> what s the warranty period for the tabletx 12 </s>
-<s> apply the promo code <UNK> to my homehub speaker order </s>
-<s> gps accuracy on my robot vacuum x is off by 3 meters </s>
-<s> gps accuracy on my fitband ultra is off by 9 meters </s>
-<s> i was charged <UNK> 00 twice for the same e-reader glow </s>
-<s> fix this immediately </s>
-<s> i ve been waiting 32 days for my e-reader glow and it still hasn t arrived </s>
+<s> your fitband ultra broke after just 45 days of use </s>
+<s> totally unacceptable </s>
+<s> i need an invoice for my fitband ultra purchase of <UNK> 00 </s>
+<s> i ve contacted support 35 times about my laptopair m3 issue with no resolution </s>
+<s> the airbuds max microphone doesn t work during photocloud calls </s>
+<s> i ve been waiting 43 days for my smartwatch pro and it still hasn t arrived </s>
+<s> the midnight black screen on my vr headset plus keeps flickering randomly </s>
+<s> the powerbank titan app crashes every time i open smarthome hub </s>
 <s> what s the warranty period for the smart thermostat </s>
-<s> how do i track my powerbank titan order placed 42 days ago </s>
-<s> the portable monitor exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> switched to your fitband ultra from a competitor and couldn t be happier </s>
-<s> the sunset orange tabletx 12 looks even better in person </s>
-<s> highly recommend </s>
-<s> the new cloudcam 360 update is fantastic </s>
-<s> love the improvements </s>
-<s> gps accuracy on my powerbank titan is off by <UNK> meters </s>
-<s> i was charged <UNK> 00 twice for the same smartlock v2 </s>
-<s> fix this immediately </s>
+<s> what s the return policy for tabletx 12 purchased 26 days ago </s>
+<s> do you offer a student discount on robot vacuum x </s>
+<s> delete my account and all associated fittrack ai data </s>
+<s> my homehub speaker stopped working after the latest cloudsync update </s>
+<s> what s the warranty period for the smartwatch pro </s>
+<s> can t connect my airbuds max to wifi after the latest firmware update </s>
+<s> the quality of laptopair m3 has gone downhill </s>
+<s> very disappointed </s>
+<s> is the vr headset plus available in space gray </s>
+<s> been a loyal customer for <UNK> years </s>
+<s> smartwatch pro quality never disappoints </s>
+<s> i want to upgrade my portable monitor to the premium version </s>
+<s> do you offer a student discount on robot vacuum x </s>
+<s> fastest delivery ever </s>
+<s> got my robot vacuum x in just 30 days </s>
+<s> i need to change the shipping address for my droneflyer mini order </s>
+<s> your airbuds max broke after just 35 days of use </s>
+<s> totally unacceptable </s>
+<s> what payment methods do you accept for smartlock v2 </s>
+<s> bluetooth pairing fails between smartlock v2 and my other devices </s>
+<s> i ve been waiting <UNK> days for my droneflyer mini and it still hasn t arrived </s>
+<s> my laptopair m3 battery drains in 34 hours even in standby mode </s>
 <s> the quality of airbuds max has gone downhill </s>
 <s> very disappointed </s>
-<s> switched to your droneflyer mini from a competitor and couldn t be happier </s>
-<s> my homehub speaker battery drains in 6 hours even in standby mode </s>
-<s> i ve contacted support 12 times about my portable monitor issue with no resolution </s>
-<s> please refund the <UNK> 00 charged for fitband ultra order <UNK> </s>
+<s> please refund the <UNK> 00 charged for portable monitor order <UNK> </s>
+<s> what s the return policy for e-reader glow purchased <UNK> days ago </s>
+<s> how do i track my vr headset plus order placed <UNK> days ago </s>
+<s> what s the warranty period for the airbuds max </s>
+<s> absolutely love my new tabletx 12 </s>
+<s> best purchase i ve made in 15 months </s>
+<s> bluetooth pairing fails between cloudcam 360 and my other devices </s>
 <s> fastest delivery ever </s>
-<s> got my robot vacuum x in just 55 days </s>
-<s> your homehub speaker broke after just 50 days of use </s>
+<s> got my fitband ultra in just 41 days </s>
+<s> delete my account and all associated cloudsync data </s>
+<s> your portable monitor broke after just 30 days of use </s>
 <s> totally unacceptable </s>
-<s> switched to your homehub speaker from a competitor and couldn t be happier </s>
-<s> can you tell me if the e-reader glow is compatible with gamepass pro </s>
-<s> i was charged <UNK> 00 twice for the same cloudcam 360 </s>
-<s> fix this immediately </s>
-<s> i want to upgrade my smartlock v2 to the premium version </s>
-<s> how long does shipping take for the robot vacuum x to mumbai </s>
-<s> i ordered a vr headset plus in space gray but received it in the wrong color </s>
-<s> i need to change the shipping address for my smartlock v2 order </s>
-<s> the e-reader glow exceeded my expectations </s>
-<s> great value for <UNK> 00 </s>
-<s> the rose gold smartwatch pro looks even better in person </s>
-<s> highly recommend </s>
-<s> i d like to cancel my musicstream subscription effective immediately </s>
-<s> my smartwatch pro stopped working after the latest smarthome hub update </s>
-<s> can you tell me if the airbuds max is compatible with fittrack ai </s>
-<s> the midnight black smart thermostat looks even better in person </s>
-<s> highly recommend </s>
-<s> the vr headset plus overheats when running datavault for more than 41 minutes </s>
-<s> can t connect my cloudcam 360 to wifi after the latest firmware update </s>
-<s> the space gray screen on my robot vacuum x keeps flickering randomly </s>
-<s> i need to change the shipping address for my droneflyer mini order </s>
-<s> can t connect my portable monitor to wifi after the latest firmware update </s>
-<s> your streammax app makes managing my laptopair m3 so easy </s>
-<s> can you tell me if the smartwatch pro is compatible with gamepass pro </s>
-<s> apply the promo code <UNK> to my fitband ultra order </s>
-<s> please send me a replacement fitband ultra in midnight black </s>
-<s> do you offer a student discount on robot vacuum x </s>
-<s> can i upgrade my musicstream plan to include cloudcam 360 </s>
-<s> the portable monitor microphone doesn t work during techcare plus calls </s>
-<s> please send me a replacement laptopair m3 in arctic white </s>
-<s> do you offer a student discount on tabletx 12 </s>
-<s> your techcare plus team was incredibly helpful with my smartwatch pro setup </s>
-<s> i d like to cancel my securenet vpn subscription effective immediately </s>
-<s> switched to your e-reader glow from a competitor and couldn t be happier </s>
-<s> i want to upgrade my droneflyer mini to the premium version </s>
+<s> apply the promo code <UNK> to my portable monitor order </s>
 <s> fastest delivery ever </s>
-<s> got my smart thermostat in just 43 days </s>
-<s> delete my account and all associated streammax data </s>
-<s> streammax integration with powerbank titan stopped working yesterday </s>
-<s> great customer support experience regarding my tabletx 12 </s>
-<s> issue resolved in 4 minutes </s>
+<s> got my smartlock v2 in just 45 days </s>
+<s> my droneflyer mini stopped working after the latest musicstream update </s>
+<s> i ve been waiting 21 days for my cloudcam 360 and it still hasn t arrived </s>
+<s> transfer my datavault subscription to a different email address </s>
+<s> terrible customer experience </s>
+<s> waited 31 minutes on hold about my e-reader glow </s>
+<s> bluetooth pairing fails between e-reader glow and my other devices </s>
+<s> i need to change the shipping address for my smart thermostat order </s>
+<s> the smart thermostat microphone doesn t work during streammax calls </s>
+<s> the sunset orange homehub speaker looks even better in person </s>
+<s> highly recommend </s>
+<s> the e-reader glow app crashes every time i open cloudsync </s>
+<s> please refund the <UNK> 00 charged for smartlock v2 order <UNK> </s>
+<s> please refund the <UNK> 00 charged for smart thermostat order <UNK> </s>
+<s> i need to change the shipping address for my fitband ultra order </s>
+<s> the e-reader glow microphone doesn t work during gamepass pro calls </s>
+<s> the sunset orange robot vacuum x looks even better in person </s>
+<s> highly recommend </s>
+<s> transfer my cloudsync subscription to a different email address </s>
+<s> how do i track my vr headset plus order placed 10 days ago </s>
+<s> how do i track my cloudcam 360 order placed 31 days ago </s>
+<s> please refund the <UNK> 00 charged for tabletx 12 order <UNK> </s>
+<s> my powerbank titan battery drains in 32 hours even in standby mode </s>
+<s> what payment methods do you accept for homehub speaker </s>
+<s> fastest delivery ever </s>
+<s> got my tabletx 12 in just 19 days </s>
+<s> terrible customer experience </s>
+<s> waited <UNK> minutes on hold about my fitband ultra </s>
+<s> what payment methods do you accept for tabletx 12 </s>
+<s> bluetooth pairing fails between smart thermostat and my other devices </s>
+<s> i need to change the shipping address for my e-reader glow order </s>
+<s> the ocean blue airbuds max looks even better in person </s>
+<s> highly recommend </s>
+<s> what s the warranty period for the robot vacuum x </s>
+<s> the quality of tabletx 12 has gone downhill </s>
+<s> very disappointed </s>
+<s> is droneflyer mini eligible for the current promotion </s>
 <s> been a loyal customer for 60 years </s>
 <s> droneflyer mini quality never disappoints </s>
-<s> my powerbank titan battery drains in 7 hours even in standby mode </s>
-<s> transfer my streammax subscription to a different email address </s>
-<s> fastest delivery ever </s>
-<s> got my tabletx 12 in just 51 days </s>
-<s> the silver powerbank titan looks even better in person </s>
+<s> been a loyal customer for 40 years </s>
+<s> laptopair m3 quality never disappoints </s>
+<s> i ve been waiting 51 days for my vr headset plus and it still hasn t arrived </s>
+<s> switched to your fitband ultra from a competitor and couldn t be happier </s>
+<s> the smart thermostat exceeded my expectations </s>
+<s> great value for <UNK> 00 </s>
+<s> i need to change the shipping address for my droneflyer mini order </s>
+<s> can you tell me if the smartwatch pro is compatible with gamepass pro </s>
+<s> the smart thermostat exceeded my expectations </s>
+<s> great value for <UNK> 00 </s>
+<s> i ve been waiting 34 days for my homehub speaker and it still hasn t arrived </s>
+<s> i ordered a portable monitor in ocean blue but received it in the wrong color </s>
+<s> can t connect my e-reader glow to wifi after the latest firmware update </s>
+<s> the laptopair m3 overheats when running datavault for more than 57 minutes </s>
+<s> the silver screen on my droneflyer mini keeps flickering randomly </s>
+<s> i was charged <UNK> 00 twice for the same smartwatch pro </s>
+<s> fix this immediately </s>
+<s> the cloudcam 360 microphone doesn t work during smarthome hub calls </s>
+<s> can you escalate my laptopair m3 complaint to a manager </s>
+<s> terrible customer experience </s>
+<s> waited 40 minutes on hold about my smartlock v2 </s>
+<s> your techcare plus has been down for 60 hours and i can t access my account </s>
+<s> please send me a replacement vr headset plus in arctic white </s>
+<s> can t connect my robot vacuum x to wifi after the latest firmware update </s>
+<s> your techcare plus team was incredibly helpful with my smartwatch pro setup </s>
+<s> the portable monitor exceeded my expectations </s>
+<s> great value for <UNK> 00 </s>
+<s> your homehub speaker broke after just 21 days of use </s>
+<s> totally unacceptable </s>
+<s> your tabletx 12 broke after just 22 days of use </s>
+<s> totally unacceptable </s>
+<s> i need to change the shipping address for my e-reader glow order </s>
+<s> what payment methods do you accept for vr headset plus </s>
+<s> the quality of vr headset plus has gone downhill </s>
+<s> very disappointed </s>
+<s> switched to your smartlock v2 from a competitor and couldn t be happier </s>
+<s> your datavault has been down for 19 hours and i can t access my account </s>
+<s> the fitband ultra i received is completely different from what was advertised </s>
+<s> how long does shipping take for the airbuds max to mumbai </s>
+<s> the <UNK> <UNK> robot vacuum x looks even better in person </s>
 <s> highly recommend </s>
-<s> i ve contacted support 12 times about my homehub speaker issue with no resolution </s>
-<s> your streammax has been down for 10 hours and i can t access my account </s>
-<s> is droneflyer mini eligible for the current promotion </s>
-<s> how long does shipping take for the powerbank titan to toronto </s>
+<s> great customer support experience regarding my laptopair m3 </s>
+<s> issue resolved in 19 minutes </s>
+<s> i need an invoice for my powerbank titan purchase of <UNK> 00 </s>
+<s> the vr headset plus app crashes every time i open streammax </s>

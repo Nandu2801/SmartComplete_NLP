@@ -18,6 +18,7 @@ SmartComplete_NLP_Assignment1/
 ├── export_reports.py     # Rebuild both PDFs
 ├── demo_smartcomplete.py # Print clean, repeatable demo cases
 ├── main.py               # Prepare, train, evaluate, demonstrate
+├── TEAMMATE_RUN_GUIDE.md # Clone, install, run, and troubleshoot
 ├── prepare_and_verify.ps1 # Rebuild and audit the submission
 └── requirements.txt
 ```
@@ -31,7 +32,7 @@ python -m pip install -r requirements.txt
 python main.py
 ```
 
-`main.py` reads the supplied customer-support CSV from the parent directory, creates the dataset partitions and training-only vocabulary, selects hyperparameters on validation data, evaluates once on test data, writes tables and plots, saves model artifacts, and prints suggestion examples.
+`main.py` reads the bundled customer-support CSV from `data/nlp_customer_support_classification.csv` and uses its English (`en`) records to meet the assignment's English/Hinglish corpus requirement. It creates the dataset partitions and training-only vocabulary, selects hyperparameters on validation data, evaluates once on test data, writes tables and plots, saves model artifacts, and prints suggestion examples. No external CSV in the parent directory is required.
 
 To keep entering partial sentences and receive next-word suggestions from both systems, run:
 
@@ -55,13 +56,15 @@ To run the focused assignment reference tests:
 python -m unittest discover -s tests -v
 ```
 
+For teammate clone, install, run, and troubleshooting instructions, see [TEAMMATE_RUN_GUIDE.md](TEAMMATE_RUN_GUIDE.md).
+
 For the complete reproducible build, test, PDF generation, and required-file audit:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\prepare_and_verify.ps1
 ```
 
-The script does not move or delete files. It lists unexpected root entries for manual review and warns when fewer than two genuine screenshots are present.
+The script does not move or delete files. It lists unexpected root entries for manual review and warns when fewer than two visual evidence images are present.
 
 ## Reproducibility and Evaluation
 
@@ -85,4 +88,4 @@ This converts `report/numerical_solutions.md` and `report/SmartComplete_Final_Re
 
 ## Final Submission Contents
 
-Include the source code, `data/`, `models/`, `results/`, both PDFs in `report/`, and the Markdown report sources. Add at least two genuine screenshots of the application running to `screenshots/` if required by your instructor.
+Include the source code, `data/`, `models/`, `results/`, both PDFs in `report/`, and the Markdown report sources. The current images in `screenshots/` are rendered console-output illustrations; capture actual application screenshots there if your instructor requires genuine screenshots.

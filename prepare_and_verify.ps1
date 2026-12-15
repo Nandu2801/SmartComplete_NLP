@@ -21,9 +21,9 @@ foreach ($directory in $directories) {
 $requiredSources = @(
     "main.py",
     "demo_smartcomplete.py",
-    "demo_smartcomplete.py",
     "export_reports.py",
     "README.md",
+    "TEAMMATE_RUN_GUIDE.md",
     "requirements.txt",
     ".vscode\settings.json",
     ".github\copilot-instructions.md",
@@ -63,7 +63,9 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 $requiredFiles = @(
-    "main.py", "demo_smartcomplete.py", "README.md", "requirements.txt",
+    "main.py", "demo_smartcomplete.py", "README.md", "TEAMMATE_RUN_GUIDE.md",
+    "requirements.txt",
+    "data\nlp_customer_support_classification.csv",
     "data\corpus.txt", "data\train.txt", "data\validation.txt",
     "data\test.txt", "data\vocabulary.txt",
     "src\preprocess.py", "src\ngram_model.py", "src\interpolation.py",
@@ -74,6 +76,8 @@ $requiredFiles = @(
     "results\weight_experiments.csv", "results\alpha_experiments.csv",
     "results\plots\perplexity_comparison.png",
     "results\plots\accuracy_comparison.png",
+    "screenshots\SmartComplete_Context_Demo.png",
+    "screenshots\SmartComplete_Interactive_Demo.png",
     "report\numerical_solutions.pdf", "report\SmartComplete_Final_Report.pdf"
 )
 
@@ -102,14 +106,14 @@ $screenshots = @(
         Where-Object { $_.Extension -match "^\.(png|jpg|jpeg)$" }
 )
 if ($screenshots.Count -lt 2) {
-    Write-Host "[ACTION NEEDED] Add at least two genuine SmartComplete run screenshots to screenshots\." -ForegroundColor Yellow
+    Write-Host "[ACTION NEEDED] Add at least two SmartComplete visual evidence images to screenshots\." -ForegroundColor Yellow
 }
 
 $allowedRootEntries = @(
     "data", "models", "report", "results", "screenshots", "src", "tests",
     ".vscode", ".github", "__pycache__", ".pytest_cache", ".git", ".gitignore",
     "main.py", "README.md", "requirements.txt", "export_reports.py",
-    "demo_smartcomplete.py", "prepare_and_verify.ps1"
+    "demo_smartcomplete.py", "prepare_and_verify.ps1", "TEAMMATE_RUN_GUIDE.md"
 )
 $extraRootEntries = @(
     Get-ChildItem -LiteralPath $ProjectRoot -Force |

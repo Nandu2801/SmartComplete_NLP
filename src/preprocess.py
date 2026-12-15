@@ -42,15 +42,25 @@ def split_text_sentences(text: str) -> List[str]:
     return [sentence for part in parts if (sentence := clean_text(part))]
 
 
-def read_documents(csv_path: str) -> List[str]:
+def read_documents(csv_path: str, language: str = "en") -> List[str]:
     frame = pd.read_csv(csv_path)
     if "text" not in frame.columns:
         raise ValueError("CSV must contain a 'text' column")
-    return [
+    if "language" not in frame.columns:
+        raise ValueError("CSV must contain a 'language' column")
+    language_code = language.strip().lower()
+    frame = frame[
+        frame["language"].fillna("").astype(str).str.strip().str.lower()
+        == language_code
+    ]
+    documents = [
         str(value).strip()
         for value in frame["text"].tolist()
         if pd.notna(value) and str(value).strip()
     ]
+    if not documents:
+        raise ValueError(f"CSV contains no non-empty documents for language '{language_code}'")
+    return documents
 
 
 def read_corpus(csv_path: str) -> List[str]:

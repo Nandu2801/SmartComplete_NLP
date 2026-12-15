@@ -1,11 +1,17 @@
 import unittest
 
+from main import DATASET_PATH
 from src.app import run_interactive, suggest
 from src.evaluate import perplexity
 from src.interpolation import InterpolatedNGram
 from src.ngram_model import NGramModel
 from src.backoff import StupidBackoff
-from src.preprocess import sentence_tokens, split_documents, split_text_sentences
+from src.preprocess import (
+    read_documents,
+    sentence_tokens,
+    split_documents,
+    split_text_sentences,
+)
 
 
 def small_model():
@@ -22,6 +28,10 @@ def small_model():
 
 
 class AssignmentExampleTests(unittest.TestCase):
+    def test_bundled_dataset_is_available_and_reads_english_records(self):
+        self.assertTrue(DATASET_PATH.is_file())
+        self.assertEqual(len(read_documents(str(DATASET_PATH))), 391)
+
     def test_mle_probabilities(self):
         model = small_model()
         self.assertAlmostEqual(model.bigram_probability("your", "order"), 0.75)
