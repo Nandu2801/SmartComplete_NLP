@@ -76,8 +76,14 @@ Run `python main.py --interactive` to enter partial sentences and see the top su
 
 ## 7. Visual Evidence
 
-The graphs below are generated from held-out test results. Genuine desktop screenshots of the interactive application have not yet been added to `screenshots/`.
+The graphs below are generated from held-out test results.
 
 ![Test-set perplexity by model](../results/plots/perplexity_comparison.png)
 
 ![Test-set Top-1 and Top-3 accuracy by model](../results/plots/accuracy_comparison.png)
+
+The following terminal evidence images show the SmartComplete context demo and interactive mode with unknown-word handling.
+
+![SmartComplete context demonstration](../screenshots/SmartComplete_Context_Demo.png)
+
+![SmartComplete interactive demonstration](../screenshots/SmartComplete_Interactive_Demo.png)
