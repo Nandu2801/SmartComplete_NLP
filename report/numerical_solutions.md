@@ -1,4 +1,13 @@
-# Numerical Solutions — SmartComplete NLP Assignment
+# **Numerical Solutions — SmartComplete NLP Assignment**
+
+## **Student Details**
+
+| **Field** | **Details** |
+|---|---|
+| **Student Name** | Nagireddy Nandu Srinivasa Hariharan |
+| **Student ID / Group** | 2025AC05410 / Group 121 |
+| **Submission Date** | 16 December 2026 |
+| **Group Members** | Atish Satish Gosavi, Rushikesh Dilip Surwase, Geetha Sambhavi Bodapati, Nagireddy N Srinivasa Hariharan, Ashvinkumar Shivabhai Patel |
 
 ## Q1. N-gram Counts and MLE
 
